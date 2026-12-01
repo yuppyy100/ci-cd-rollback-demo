@@ -255,7 +255,6 @@ HTML = """
 
 @app.route("/")
 def home():
-    raise RuntimeError("Simulated deployment failure!")
 
     selected = session.get("selected", [])
 
